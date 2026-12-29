@@ -34,12 +34,10 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
   <img src="assets/icons/sql.svg" width="52" height="52" alt="SQL" title="SQL" />
   <img src="assets/icons/python.svg" width="52" height="52" alt="Python" title="Python" />
   <img src="assets/icons/java.svg" width="52" height="52" alt="Java" title="Java" />
-  <img src="assets/icons/html.svg" width="52" height="52" alt="HTML" title="HTML" />
   <img src="assets/icons/markdown.svg" width="52" height="52" alt="Markdown" title="Markdown" />
 </p>
 
-**Dados e programação:** `SQL` · `Python` · `Java`<br>
-**Marcação:** `HTML` · `Markdown`
+`SQL` · `Python` · `Java` · `Markdown`
 
 ### IDEs, ferramentas e versionamento
 
@@ -60,8 +58,6 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
 
 `Programação Orientada a Objetos (POO)` · `Java Swing` · `Estruturas de Dados` · `Cálculo` · `Arquitetura de Computadores`
 
-**Padrões de projeto (GoF):** `Decorator` · `Composite` · `Strategy` · `State` · `Criacionais`
-
 ### Gestão e habilidades interpessoais
 
 `Gestão de Projetos e Processos` · `Organização Documental` · `Comunicação e Didática` · `Ensino de Tecnologia e Robótica`
@@ -73,14 +69,14 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
   <a href="https://github.com/MariaClaraSantosSilva/Portaria-Digital-"><img src="assets/project-portaria.svg" width="390" alt="Portaria Digital: aplicação Java em console que simula a gestão de encomendas de um condomínio. Ver repositório." /></a>
 </p>
 <p align="center">
-  <img src="assets/project-estoque.svg" width="390" alt="Controle de Estoque: sistema em Java modelado para um mercadinho. Código não publicado." />
-  <img src="assets/project-universidade50.svg" width="390" alt="Universidade 50+: projeto de extensão UPE e SESC voltado à inclusão digital de pessoas idosas." />
+  <a href="https://github.com/MariaClaraSantosSilva/MariaClaraSantosSilva/tree/main/projetos/controle-de-estoque"><img src="assets/project-estoque.svg" width="390" alt="Controle de Estoque: sistema em Java para um mercadinho, com cadastro, vendas e faturamento. Ver código." /></a>
+  <a href="https://mariaclarasantossilva.github.io/Portfolio/projetos/desafio-avl.html"><img src="assets/project-desafio-avl.svg" width="390" alt="Desafio AVL: jogo de tabuleiro no navegador sobre árvores AVL. Jogar agora." /></a>
 </p>
 
 ### Mais projetos
 
 <p align="center">
-  <a href="https://mariaclarasantossilva.github.io/Portfolio/projetos/desafio-avl.html"><img src="assets/project-desafio-avl.svg" width="390" alt="Desafio AVL: jogo de tabuleiro no navegador sobre árvores AVL. Jogar agora." /></a>
+  <img src="assets/project-universidade50.svg" width="390" alt="Universidade 50+: projeto de extensão UPE e SESC voltado à inclusão digital de pessoas idosas." />
   <a href="https://mariaclarasantossilva.github.io/Portfolio/"><img src="assets/project-portfolio.svg" width="390" alt="Portfólio: site pessoal interativo em português e inglês. Visitar site." /></a>
 </p>
 
@@ -107,15 +103,9 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
 <details>
 <summary><b>✦ Controle de Estoque (Mercadinho)</b></summary>
 
-- Modelagem orientada a objetos em Java, pensada para a rotina de um pequeno comércio
-
-</details>
-
-<details>
-<summary><b>✦ Universidade 50+</b></summary>
-
-- Letramento digital para pessoas idosas, em parceria com o SESC
-- Outra ação de extensão: **ReciclaEBot**, jornada formativa sobre sustentabilidade e economia circular
+- Cadastro, listagem, busca por nome, registro de vendas e relatório de faturamento
+- Aviso automático quando restam 5 unidades ou menos
+- Classes `Produto`, `Venda` e `SistemaEstoque`, com dados em memória; feito em dupla na UPE
 
 </details>
 
@@ -128,6 +118,10 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
 
 </details>
 
-<br>
+<details>
+<summary><b>✦ Universidade 50+</b></summary>
 
-<p align="center"><sub>O LicitaFácil é um projeto acadêmico da UPE e o Portaria Digital é uma simulação em console.</sub></p>
+- Letramento digital para pessoas idosas, em parceria com o SESC
+- Outra ação de extensão: **ReciclaEBot**, jornada formativa sobre sustentabilidade e economia circular
+
+</details>
