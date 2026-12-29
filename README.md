@@ -1,39 +1,133 @@
-<h4 data-importer="text" align="left">Hi, I'm Maria Clara, a developer continuously learning and building. I'm currently pursuing a Bachelor's degree in Information Systems at the University of Pernambuco (UPE). <br>Passionate about technology, data, and problem-solving, I'm focusing my journey on software development and data analysis with Python and Java, always looking for new challenges to expand my skills.<br>This is where I share what I'm learning and building as I grow in tech.</h4>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Maria Clara Santos da Silva. Sistemas de Informação na UPE, com foco em dados e software." />
+</p>
 
-###
+<p align="center">
+  <img src="assets/badges/graduacao.svg" height="26" alt="Sistemas de Informação: UPE" />
+  <img src="assets/badges/foco.svg" height="26" alt="Foco: Dados e BI" />
+  <img src="assets/badges/conclusao.svg" height="26" alt="Conclusão prevista: 2029.1" />
+</p>
 
-<div data-importer="socials" align="left">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/maria-clara-santos-71232736a"><img src="assets/badges/linkedin.svg" height="26" alt="LinkedIn" /></a>
+  <a href="https://github.com/MariaClaraSantosSilva?tab=repositories"><img src="assets/badges/github.svg" height="26" alt="Repositórios no GitHub" /></a>
+  <a href="mailto:mariaclaracontato.dev@gmail.com"><img src="assets/badges/email.svg" height="26" alt="Enviar e-mail" /></a>
+  <a href="https://mariaclarasantossilva.github.io/Portfolio/"><img src="assets/badges/portfolio.svg" height="26" alt="Portfólio" /></a>
+</p>
 
-<div data-importer="profile-views" align="center"> 
-  <img width="250" height="250" alt="4a1510ec5d102d1d9560e08904ed9403" src="https://github.com/user-attachments/assets/92da6438-b6a9-44b3-960d-78c8a0ebaabf" />
+## ✦ Sobre mim
 
+Sou **Maria Clara Santos da Silva**, estudante de **Sistemas de Informação na Universidade de Pernambuco (UPE)**, Campus Surubim, com conclusão prevista para 2029.1. Meu foco está em **Análise de Dados, Business Intelligence, Modelagem de Dados, Estatística** e desenvolvimento de software.
 
-<h3 data-importer="text" align="left">Languages and Tools</h3>
+Trabalho como Agente Administrativo na Prefeitura de Bom Jardim, na Creche CEMEI Raimundo da Silva, com organização de processos, gestão documental e rotinas administrativas. Somo a isso projetos de software e a experiência de ensinar **informática, programação e robótica**.
 
-###
+Gosto de transformar dados brutos em decisões claras, estruturar sistemas confiáveis e comunicar soluções técnicas de forma simples.
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
+**Localização:** Bom Jardim / Surubim, Pernambuco, Brasil<br>
+**Idiomas:** Português (nativo) · Inglês (fluente, certificado CCAA) · Espanhol (intermediário)
 
-###
+## ✦ Tecnologias e habilidades
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/MariaClaraSantosSilva/MariaClaraSantosSilva/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-</div>
+### Linguagens e dados
 
-###
+<p>
+  <img src="assets/icons/sql.svg" width="52" height="52" alt="SQL" title="SQL" />
+  <img src="assets/icons/python.svg" width="52" height="52" alt="Python" title="Python" />
+  <img src="assets/icons/java.svg" width="52" height="52" alt="Java" title="Java" />
+  <img src="assets/icons/html.svg" width="52" height="52" alt="HTML" title="HTML" />
+  <img src="assets/icons/markdown.svg" width="52" height="52" alt="Markdown" title="Markdown" />
+</p>
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=MariaClaraSantosSilva.MariaClaraSantosSilva&"  />
-</div>
+**Dados e programação:** `SQL` · `Python` · `Java`<br>
+**Marcação:** `HTML` · `Markdown`
 
-###
+### IDEs, ferramentas e versionamento
 
+<p>
+  <img src="assets/icons/vscode.svg" width="52" height="52" alt="Visual Studio Code" title="Visual Studio Code" />
+  <img src="assets/icons/eclipse.svg" width="52" height="52" alt="Eclipse" title="Eclipse" />
+  <img src="assets/icons/git.svg" width="52" height="52" alt="Git" title="Git" />
+  <img src="assets/icons/github.svg" width="52" height="52" alt="GitHub" title="GitHub" />
+</p>
 
+`Visual Studio Code` · `Eclipse` · `Git` · `GitHub`
 
+### Dados, análise e BI
+
+`Análise de Dados` · `Business Intelligence (BI)` · `Modelagem de Dados` · `Banco de Dados` · `Estatística` · `Teste de Hipóteses (ANOVA / teste t)`
+
+### Engenharia e fundamentos
+
+`Programação Orientada a Objetos (POO)` · `Java Swing` · `Estruturas de Dados` · `Cálculo` · `Arquitetura de Computadores`
+
+**Padrões de projeto (GoF):** `Decorator` · `Composite` · `Strategy` · `State` · `Criacionais`
+
+### Gestão e habilidades interpessoais
+
+`Gestão de Projetos e Processos` · `Organização Documental` · `Comunicação e Didática` · `Ensino de Tecnologia e Robótica`
+
+## ✦ Projetos em destaque
+
+<p align="center">
+  <a href="https://github.com/MariaClaraSantosSilva/LicitaFacil"><img src="assets/project-licitafacil.svg" width="390" alt="LicitaFácil: aplicação desktop em Java Swing para gerenciar licitações públicas em pequenos municípios. Ver repositório." /></a>
+  <a href="https://github.com/MariaClaraSantosSilva/Portaria-Digital-"><img src="assets/project-portaria.svg" width="390" alt="Portaria Digital: aplicação Java em console que simula a gestão de encomendas de um condomínio. Ver repositório." /></a>
+</p>
+<p align="center">
+  <img src="assets/project-estoque.svg" width="390" alt="Controle de Estoque: sistema em Java modelado para um mercadinho. Código não publicado." />
+  <img src="assets/project-universidade50.svg" width="390" alt="Universidade 50+: projeto de extensão UPE e SESC voltado à inclusão digital de pessoas idosas." />
+</p>
+
+### Mais projetos
+
+<p align="center">
+  <a href="https://mariaclarasantossilva.github.io/Portfolio/projetos/desafio-avl.html"><img src="assets/project-desafio-avl.svg" width="390" alt="Desafio AVL: jogo de tabuleiro no navegador sobre árvores AVL. Jogar agora." /></a>
+  <a href="https://mariaclarasantossilva.github.io/Portfolio/"><img src="assets/project-portfolio.svg" width="390" alt="Portfólio: site pessoal interativo em português e inglês. Visitar site." /></a>
+</p>
+
+### Destaques técnicos
+
+<details>
+<summary><b>✦ LicitaFácil</b></summary>
+
+- Ciclo completo: editais, fornecedores, propostas, julgamento, contratos e auditoria
+- Status do edital controlado por máquina de estados
+- Arquitetura em camadas (`ui`, `service`, `model`, `persistence`), 100% offline e sem servidor
+
+</details>
+
+<details>
+<summary><b>✦ Portaria Digital</b></summary>
+
+- **Strategy** define as regras de cada tipo de encomenda: comum, frágil, perecível e volumosa
+- **Observer** atualiza painel, log e morador a cada mudança de status
+- **Adapter** isola o serviço de mensagens e **Singleton** centraliza a configuração do condomínio
+
+</details>
+
+<details>
+<summary><b>✦ Controle de Estoque (Mercadinho)</b></summary>
+
+- Modelagem orientada a objetos em Java, pensada para a rotina de um pequeno comércio
+
+</details>
+
+<details>
+<summary><b>✦ Universidade 50+</b></summary>
+
+- Letramento digital para pessoas idosas, em parceria com o SESC
+- Outra ação de extensão: **ReciclaEBot**, jornada formativa sobre sustentabilidade e economia circular
+
+</details>
+
+<details>
+<summary><b>✦ Desafio AVL e Portfólio</b></summary>
+
+- O jogo usa um algoritmo AVL real para gerar e corrigir as etapas de balanceamento
+- Tabuleiro desenhado em SVG e partida salva no navegador
+- [Código do portfólio e do jogo](https://github.com/MariaClaraSantosSilva/Portfolio)
+
+</details>
+
+<br>
+
+<p align="center"><sub>O LicitaFácil é um projeto acadêmico da UPE e o Portaria Digital é uma simulação em console.</sub></p>
