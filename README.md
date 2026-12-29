@@ -19,7 +19,7 @@
 
 Sou **Maria Clara Santos da Silva**, estudante de **Sistemas de Informação na Universidade de Pernambuco (UPE)**, Campus Surubim, com conclusão prevista para 2029.1. Meu foco está em **Análise de Dados, Business Intelligence, Modelagem de Dados, Estatística** e desenvolvimento de software.
 
-Trabalho como Agente Administrativo na Prefeitura de Bom Jardim, na Creche CEMEI Raimundo da Silva, com organização de processos, gestão documental e rotinas administrativas. Somo a isso projetos de software e a experiência de ensinar **informática, programação e robótica**.
+Tenho experiência em **organização de processos, gestão documental e rotinas administrativas**, além de projetos de software e do ensino de **informática, programação e robótica**.
 
 Gosto de transformar dados brutos em decisões claras, estruturar sistemas confiáveis e comunicar soluções técnicas de forma simples.
 
@@ -77,6 +77,9 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
 
 <p align="center">
   <img src="assets/project-universidade50.svg" width="390" alt="Universidade 50+: projeto de extensão UPE e SESC voltado à inclusão digital de pessoas idosas." />
+  <img src="assets/project-reciclaebot.svg" width="390" alt="ReciclaEBot: jornada de extensão que une IA, sustentabilidade e economia circular na gestão de resíduos." />
+</p>
+<p align="center">
   <a href="https://mariaclarasantossilva.github.io/Portfolio/"><img src="assets/project-portfolio.svg" width="390" alt="Portfólio: site pessoal interativo em português e inglês. Visitar site." /></a>
 </p>
 
@@ -122,6 +125,13 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
 <summary><b>✦ Universidade 50+</b></summary>
 
 - Letramento digital para pessoas idosas, em parceria com o SESC
-- Outra ação de extensão: **ReciclaEBot**, jornada formativa sobre sustentabilidade e economia circular
+
+</details>
+
+<details>
+<summary><b>✦ ReciclaEBot</b></summary>
+
+- Jornada formativa e de extensão tecnológica
+- Integra inovação digital, inteligência artificial, sustentabilidade e economia circular
 
 </details>
