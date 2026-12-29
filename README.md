@@ -69,8 +69,8 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
   <a href="https://github.com/MariaClaraSantosSilva/Portaria-Digital-"><img src="assets/project-portaria.svg" width="390" alt="Portaria Digital: aplicação Java em console que simula a gestão de encomendas de um condomínio. Ver repositório." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/MariaClaraSantosSilva/MariaClaraSantosSilva/tree/main/projetos/controle-de-estoque"><img src="assets/project-estoque.svg" width="390" alt="Controle de Estoque: sistema em Java para um mercadinho, com cadastro, vendas e faturamento. Ver código." /></a>
-  <a href="https://mariaclarasantossilva.github.io/Portfolio/projetos/desafio-avl.html"><img src="assets/project-desafio-avl.svg" width="390" alt="Desafio AVL: jogo de tabuleiro no navegador sobre árvores AVL. Jogar agora." /></a>
+  <a href="https://github.com/MariaClaraSantosSilva/Controle-de-Estoque"><img src="assets/project-estoque.svg" width="390" alt="Controle de Estoque: sistema em Java para um mercadinho, com cadastro, vendas e faturamento. Ver repositório." /></a>
+  <a href="https://github.com/MariaClaraSantosSilva/Desafio-AVL"><img src="assets/project-desafio-avl.svg" width="390" alt="Desafio AVL: jogo de tabuleiro no navegador sobre árvores AVL. Ver repositório." /></a>
 </p>
 
 ### Mais projetos
@@ -113,11 +113,11 @@ Gosto de transformar dados brutos em decisões claras, estruturar sistemas confi
 </details>
 
 <details>
-<summary><b>✦ Desafio AVL e Portfólio</b></summary>
+<summary><b>✦ Desafio AVL</b></summary>
 
 - O jogo usa um algoritmo AVL real para gerar e corrigir as etapas de balanceamento
 - Tabuleiro desenhado em SVG e partida salva no navegador
-- [Código do portfólio e do jogo](https://github.com/MariaClaraSantosSilva/Portfolio)
+- [Jogar agora no navegador](https://mariaclarasantossilva.github.io/Portfolio/projetos/desafio-avl.html)
 
 </details>
 
